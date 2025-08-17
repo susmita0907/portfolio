@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Mental Health",
+    "description": "A personal website showcasing my work.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "url": "https://mentalhealthanimesh.netlify.app/"
+  },
+  {
+    "title": "House Price Prediction",
+    "description": "Compairing efficiency between Linear Regression Model and Random Forest Regressor model to predict house price",
+    "tags": ["Python", "Mathplotlib", "Seaborn","Sikit learn"],
+    "repo": "https://github.com/susmita0907/house-price-prediction.git"
+  },
+  {
+    "title": "E-Learning Website",
+    "description": "A personal website showcasing my work",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "url": "https://elearning-logixor.netlify.app/"
+  },
+  {
+    "title": "Movie Recomender System ",
+    "description": "A personal AI based movie recomender model",
+    "tags": ["Python", "Mathplotlib", "Vectorization"],
+    "repo": "https://github.com/susmita0907/movie.git"
+  }
+]
